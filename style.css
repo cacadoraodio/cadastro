@@ -1,0 +1,32 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    text-shadow: 2px 2px 4px #491d40;
+    color: #580c4c;
+    font-size: 30px;
+    margin-top: 80px;
+    background-color: #fcc3f9;
+    display: flex;
+    flex-direction: column;
+    grid-template-columns: repeat(2, auto);
+
+  }
+  
+  button {
+    margin: 20px;
+    padding: 18px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ac7fb9;
+    color: rgba(118, 47, 128, 0.753);
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #541069;
+  }
+  
+  h1{
+    background-color: rgb(97, 35, 116);
+  }
